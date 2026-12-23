@@ -1,0 +1,6 @@
+{
+  "name": "Weather Pro",
+  "description": "Ultra-realistic weather app with live animated skies, 24-hour and 7-day forecasts, air quality, interactive rain radar, global city search, offline caching, and severe weather alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Weather Pro</string>
+    <string name="notification_channel_alerts_name">Severe Weather Alerts</string>
+    <string name="notification_channel_alerts_desc">Urgent advisories for storms, extreme heat, cold, high wind, and poor air quality.</string>
+    <string name="notification_channel_daily_name">Daily Weather Report</string>
+    <string name="notification_channel_daily_desc">Morning summary with your local high, low, and rain outlook.</string>
+    <string name="cd_refresh_weather">Refresh weather</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_use_gps">Use current GPS location</string>
+    <string name="cd_search_city">Search city worldwide</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_delete_city">Remove saved city</string>
+    <string name="cd_toggle_units">Toggle Celsius or Fahrenheit</string>
+    <string name="cd_radar_play_pause">Play or pause radar animation</string>
+    <string name="cd_radar_zoom_in">Zoom in map</string>
+    <string name="cd_radar_zoom_out">Zoom out map</string>
+    <string name="cd_radar_recenter">Center map on active city</string>
+</resources>
